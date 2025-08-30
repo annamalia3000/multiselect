@@ -1,4 +1,4 @@
-# Multiselect Component Test Task
+# Multiselect Component 
 
 ## Description
 
@@ -50,4 +50,4 @@ The component allows users to select multiple options, search within options, an
   placeholder="Select timezones"
 />
 ```
-# multiselect
+
